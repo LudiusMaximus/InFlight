@@ -22772,11 +22772,20 @@ local global_wrath = {
 
 -- WoW Forever, a 1.60 game with flight masters of its own besides those of
 -- Classic Era. Only what differs from Classic Era goes here.
--- No WoW Forever exports yet.
 local global_forever = {
   ["Horde"] = {
+    [22] = {
+      [80] = 217,
+    },
+    [3203] = {
+      ["name"] = "Rog'mar",
+      [11] = 582,
+    },
   },
   ["Alliance"] = {
+    [4] = {
+      [2] = 82,
+    },
   },
 }
 
